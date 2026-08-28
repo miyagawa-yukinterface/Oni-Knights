@@ -1,0 +1,12 @@
+{
+  "pack": {
+    "description": [
+      { "text": "Oni Knights", "color": "red", "bold": true },
+      { "text": " - 鬼ごっこミニゲーム (4モード)", "color": "gray", "bold": false }
+    ],
+    "pack_format": 88,
+    "min_format": 81,
+    "max_format": 99,
+    "supported_formats": { "min_inclusive": 81, "max_inclusive": 99 }
+  }
+}

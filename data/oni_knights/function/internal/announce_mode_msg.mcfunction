@@ -1,0 +1,1 @@
+$tellraw @a [{"text":"[Oni Knights] ","color":"red","bold":true},{"text":"ゲームモードを ","color":"white","bold":false},{"text":"$(mode_name)","color":"gold","bold":true},{"text":" に変更しました。","color":"white","bold":false}]

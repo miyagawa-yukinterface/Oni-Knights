@@ -1,0 +1,28 @@
+{
+  "criteria": {
+    "by_drill_sergeant": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "direct_entity": { "type": "minecraft:player" },
+          "source_entity": { "type": "minecraft:player", "team": "drill_sergeant" }
+        }
+      }
+    },
+    "by_exemplary_soldier": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "direct_entity": { "type": "minecraft:player" },
+          "source_entity": { "type": "minecraft:player", "team": "exemplary_soldier" }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [ "by_drill_sergeant", "by_exemplary_soldier" ]
+  ],
+  "rewards": {
+    "function": "oni_knights:catch"
+  }
+}
